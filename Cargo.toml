@@ -21,7 +21,7 @@ crates-index = { version = "4", default-features = false, features = ["git", "gi
 derive_more = { version = "2", features = ["display", "error", "from"] }
 dotenvy = "0.15"
 either = "1.12"
-font-awesome-as-a-crate = "0.3"
+font-awesome-as-a-crate = "0.4"
 futures-util = { version = "0.3", default-features = false, features = ["std"] }
 # to be kept in sync with the version used by `crates-index`
 gix = { version = "0.90", default-features = false }
