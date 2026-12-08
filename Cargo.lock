@@ -188,9 +188,9 @@ dependencies = [
 
 [[package]]
 name = "actix-web-lab"
-version = "0.29.5"
+version = "0.30.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1d634f96d3f94f293999b6acb4bd3c98b00e6f598be7a9b5649a35aecb90de1a"
+checksum = "52e26fcd55295b9607263e0cabb375f6de3fa5b65798cde25e9d4a5f5c62c440"
 dependencies = [
  "actix-http",
  "actix-router",
